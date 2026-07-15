@@ -11,6 +11,8 @@ export const assets = {
   about: "/assets/about-hero.webp",
   exhibition: "/assets/exhibition-hero.webp",
   days: "/assets/days-hero.webp",
+  introVideo: "/assets/intro.mp4",
+  introPoster: "/assets/intro-poster.jpg",
   aboutVideo: "/assets/about-video.mp4",
   tiktokCampaign: "/assets/tiktok-campaign.webp",
   tiktokIcon: "/assets/tiktok-icon.webp",

@@ -27,9 +27,19 @@ export default function HomePage() {
           <h1 className="font-display text-5xl leading-tight text-[#252847] sm:text-7xl">
             Our Campaign Proposal
           </h1>
+          <video
+            className="mt-8 aspect-video w-full max-w-xl rounded-xl border border-[#1844c9]/10 bg-white object-cover shadow-[0_24px_70px_rgba(24,68,201,0.14)]"
+            controls
+            playsInline
+            preload="metadata"
+            poster={assets.introPoster}
+            aria-label="Campaign introduction video"
+          >
+            <source src={assets.introVideo} type="video/mp4" />
+          </video>
           <Link
             href="/about-us"
-            className="moving-border mt-10 inline-flex min-h-12 items-center justify-center rounded-full bg-[#1844c9] px-8 text-sm font-bold text-white shadow-[0_18px_40px_rgba(24,68,201,0.25)] transition hover:-translate-y-0.5"
+            className="moving-border mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-[#1844c9] px-8 text-sm font-bold text-white shadow-[0_18px_40px_rgba(24,68,201,0.25)] transition hover:-translate-y-0.5"
           >
             {"It's your 'broom'!"}
           </Link>
