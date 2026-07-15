@@ -29,7 +29,9 @@ export default function HomePage() {
           </h1>
           <video
             className="mt-8 aspect-video w-full max-w-xl rounded-xl border border-[#1844c9]/10 bg-white object-cover shadow-[0_24px_70px_rgba(24,68,201,0.14)]"
+            autoPlay
             controls
+            muted
             playsInline
             preload="metadata"
             poster={assets.introPoster}

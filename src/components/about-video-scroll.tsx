@@ -20,7 +20,9 @@ export function AboutVideoScroll() {
       >
         <video
           className="h-full w-full rounded-xl bg-black object-contain"
+          autoPlay
           controls
+          muted
           playsInline
           preload="metadata"
         >
